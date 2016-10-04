@@ -1,1 +1,1 @@
-Welcome to the people wiki!
+Welcome to the **People** wiki!
