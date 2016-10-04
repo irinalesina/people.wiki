@@ -2,8 +2,7 @@
 ```sql
 CREATE DATABASE people 
    DEFAULT CHARACTER SET utf8 
-   DEFAULT COLLATE utf8_general_ci
-;
+   DEFAULT COLLATE utf8_general_ci;
 ```
 
 2) Edit Liquibase properties file (`resources/liquibase.properties`) for your environment.
