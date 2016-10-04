@@ -1,4 +1,3 @@
-### How to run:
 1) Create MySQL database:
 ```sql
 CREATE DATABASE people DEFAULT CHARACTER SET utf8 DEFAULT COLLATE utf8_general_ci;
