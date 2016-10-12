@@ -1,0 +1,1 @@
+![Database schema](https://pp.vk.me/c626121/v626121706/3192b/lL4sg8Wb1t8.jpg)
